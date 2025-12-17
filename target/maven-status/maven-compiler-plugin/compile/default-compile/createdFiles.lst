@@ -1,0 +1,8 @@
+utils\TestData$User.class
+pages\BasePage.class
+pages\ProductsPage.class
+pages\LoginPage.class
+utils\ConfigReader.class
+utils\TestData.class
+constants\UserRoles.class
+utils\DriverManager.class

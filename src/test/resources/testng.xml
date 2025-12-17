@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Authentication and Authorization Test Suite" verbose="1">
+    
+    <test name="Smoke Tests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="authentication.LoginTests"/>
+            <class name="authentication.LogoutTests"/>
+            <class name="authorization.RoleBasedAccessTests"/>
+            <class name="authorization.PermissionTests"/>
+        </classes>
+    </test>
+    
+    <test name="Authentication Tests">
+        <groups>
+            <run>
+                <include name="authentication"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="authentication.LoginTests"/>
+            <class name="authentication.LogoutTests"/>
+            <class name="authentication.SessionTests"/>
+        </classes>
+    </test>
+    
+    <test name="Authorization Tests">
+        <groups>
+            <run>
+                <include name="authorization"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="authorization.RoleBasedAccessTests"/>
+            <class name="authorization.PermissionTests"/>
+        </classes>
+    </test>
+    
+    <test name="All Tests">
+        <classes>
+            <class name="authentication.LoginTests"/>
+            <class name="authentication.LogoutTests"/>
+            <class name="authentication.SessionTests"/>
+            <class name="authorization.RoleBasedAccessTests"/>
+            <class name="authorization.PermissionTests"/>
+        </classes>
+    </test>
+    
+</suite>

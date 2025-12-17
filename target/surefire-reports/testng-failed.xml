@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Authentication and Authorization Test Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Smoke Tests(failed)" verbose="0">
+    <groups>
+      <run>
+        <include name="smoke"/>
+        <include name="smoke"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="authorization.RoleBasedAccessTests">
+        <methods>
+          <include name="testStandardUserAccess"/>
+        </methods>
+      </class> <!-- authorization.RoleBasedAccessTests -->
+      <class name="authorization.PermissionTests">
+        <methods>
+          <include name="testAddToCartPermission"/>
+        </methods>
+      </class> <!-- authorization.PermissionTests -->
+      <class name="authentication.LoginTests">
+        <methods>
+          <include name="testLoginPageElements"/>
+          <include name="testValidLogin"/>
+        </methods>
+      </class> <!-- authentication.LoginTests -->
+      <class name="authentication.LogoutTests">
+        <methods>
+          <include name="testSuccessfulLogout"/>
+        </methods>
+      </class> <!-- authentication.LogoutTests -->
+    </classes>
+  </test> <!-- Smoke Tests(failed) -->
+  <test thread-count="5" name="Authentication Tests(failed)" verbose="0">
+    <groups>
+      <run>
+        <include name="smoke"/>
+        <include name="smoke"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="authentication.LoginTests">
+        <methods>
+          <include name="testLoginPageElements"/>
+          <include name="testValidLogin"/>
+        </methods>
+      </class> <!-- authentication.LoginTests -->
+      <class name="authentication.LogoutTests">
+        <methods>
+          <include name="testSuccessfulLogout"/>
+        </methods>
+      </class> <!-- authentication.LogoutTests -->
+    </classes>
+  </test> <!-- Authentication Tests(failed) -->
+  <test thread-count="5" name="Authorization Tests(failed)" verbose="0">
+    <groups>
+      <run>
+        <include name="smoke"/>
+        <include name="smoke"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="authorization.RoleBasedAccessTests">
+        <methods>
+          <include name="testStandardUserAccess"/>
+        </methods>
+      </class> <!-- authorization.RoleBasedAccessTests -->
+      <class name="authorization.PermissionTests">
+        <methods>
+          <include name="testAddToCartPermission"/>
+        </methods>
+      </class> <!-- authorization.PermissionTests -->
+    </classes>
+  </test> <!-- Authorization Tests(failed) -->
+  <test thread-count="5" name="All Tests(failed)" verbose="0">
+    <groups>
+      <run>
+        <include name="smoke"/>
+        <include name="smoke"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="authorization.RoleBasedAccessTests">
+        <methods>
+          <include name="testStandardUserAccess"/>
+        </methods>
+      </class> <!-- authorization.RoleBasedAccessTests -->
+      <class name="authorization.PermissionTests">
+        <methods>
+          <include name="testAddToCartPermission"/>
+        </methods>
+      </class> <!-- authorization.PermissionTests -->
+      <class name="authentication.LoginTests">
+        <methods>
+          <include name="testLoginPageElements"/>
+          <include name="testValidLogin"/>
+        </methods>
+      </class> <!-- authentication.LoginTests -->
+      <class name="authentication.LogoutTests">
+        <methods>
+          <include name="testSuccessfulLogout"/>
+        </methods>
+      </class> <!-- authentication.LogoutTests -->
+    </classes>
+  </test> <!-- All Tests(failed) -->
+</suite> <!-- Failed suite [Authentication and Authorization Test Suite] -->

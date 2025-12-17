@@ -1,0 +1,7 @@
+base\BaseTest.class
+demo\SimpleLoginTest.class
+authentication\LoginTests.class
+authentication\LogoutTests.class
+authentication\SessionTests.class
+authorization\PermissionTests.class
+authorization\RoleBasedAccessTests.class
